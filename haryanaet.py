@@ -138,14 +138,14 @@ st.sidebar.title("🌾 ET₀ Controls")
 
 excel_path = st.sidebar.text_input(
     "30-Year Excel File",
-    value="Haryana_30yr_Temp_Horizontal_Years_2.xlsx"
-    if Path("Haryana_30yr_Temp_Horizontal_Years_2.xlsx").exists()
-    else "Haryana_30yr_Temp_Horizontal_Years.xlsx",
+    value="data/Haryana_30yr_Temp_Horizontal_Years_2.xlsx"
+    if Path("data/Haryana_30yr_Temp_Horizontal_Years_2.xlsx").exists()
+    else "data/Haryana_30yr_Temp_Horizontal_Years.xlsx",
 )
 
 village_shp_path = st.sidebar.text_input(
     "NWIC Village Shapefile",
-    value=r"D:\internship\haryana village boundary\vb_soi_hr.shp",
+    value=r"data/vb_soi_hr.shp",
 )
 
 district_shp_path = st.sidebar.text_input(
